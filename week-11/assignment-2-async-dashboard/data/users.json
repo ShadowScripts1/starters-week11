@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Alice",
+        "role": "admin",
+        "isActive": true
+    },
+    {
+        "id": 2,
+        "name": "Bob",
+        "role": "user",
+        "isActive": false
+    },
+    {
+        "id": 3,
+        "name": "Charlie",
+        "role": "user",
+        "isActive": true
+    },
+    {
+        "id": 4,
+        "name": "Diana",
+        "role": "editor",
+        "isActive": true
+    },
+    {
+        "id": 5,
+        "name": "Eve",
+        "role": "user",
+        "isActive": true
+    }
+]

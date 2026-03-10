@@ -1,0 +1,8 @@
+{
+    "name": "assignment-2-async-dashboard",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node index.js"
+    }
+}

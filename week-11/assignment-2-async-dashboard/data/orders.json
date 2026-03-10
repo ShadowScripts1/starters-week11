@@ -1,0 +1,51 @@
+[
+    {
+        "id": 101,
+        "userId": 1,
+        "amount": 150.00,
+        "category": "electronics",
+        "status": "shipped"
+    },
+    {
+        "id": 102,
+        "userId": 2,
+        "amount": 45.50,
+        "category": "books",
+        "status": "pending"
+    },
+    {
+        "id": 103,
+        "userId": 3,
+        "amount": 89.99,
+        "category": "electronics",
+        "status": "delivered"
+    },
+    {
+        "id": 104,
+        "userId": 1,
+        "amount": 25.00,
+        "category": "clothing",
+        "status": "delivered"
+    },
+    {
+        "id": 105,
+        "userId": 4,
+        "amount": 210.00,
+        "category": "home",
+        "status": "shipped"
+    },
+    {
+        "id": 106,
+        "userId": 5,
+        "amount": 12.50,
+        "category": "books",
+        "status": "shipped"
+    },
+    {
+        "id": 107,
+        "userId": 3,
+        "amount": 120.00,
+        "category": "clothing",
+        "status": "shipped"
+    }
+]

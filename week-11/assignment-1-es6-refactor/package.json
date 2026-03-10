@@ -1,0 +1,8 @@
+{
+    "name": "assignment-1-es6-refactor",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "start": "node modern.js"
+    }
+}
